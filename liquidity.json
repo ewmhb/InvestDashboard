@@ -1,13 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T23:05:50.107162+00:00",
+  "updated_at": "2026-11-30T04:09:59.626467+00:00",
   "series": {
     "WALCL": {
       "rows": [
-        {
-          "date": "2025-05-28",
-          "value": 6673244.0
-        },
         {
           "date": "2025-06-04",
           "value": 6672885.0
@@ -322,16 +318,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-11-29T23:05:46.375006+00:00",
+      "fetchedAt": "2026-11-30T04:09:54.621547+00:00",
       "failed": false,
       "frequency": "weekly"
     },
     "WRESBAL": {
       "rows": [
-        {
-          "date": "2025-05-28",
-          "value": 3270661.0
-        },
         {
           "date": "2025-06-04",
           "value": 3294381.0
@@ -646,16 +638,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-11-29T23:05:46.375006+00:00",
+      "fetchedAt": "2026-11-30T04:09:54.621547+00:00",
       "failed": false,
       "frequency": "weekly"
     },
     "RRPONTSYD": {
       "rows": [
-        {
-          "date": "2025-05-28",
-          "value": 173.641
-        },
         {
           "date": "2025-05-29",
           "value": 165.66
@@ -2154,16 +2142,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-11-29T23:05:46.375006+00:00",
+      "fetchedAt": "2026-11-30T04:09:54.621547+00:00",
       "failed": false,
       "frequency": "daily"
     },
     "TGA": {
       "rows": [
-        {
-          "date": "2025-05-28",
-          "value": 436627.0
-        },
         {
           "date": "2025-05-29",
           "value": 399844.0
@@ -3666,7 +3650,7 @@
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-11-29T23:05:50.107162+00:00",
+      "fetchedAt": "2026-11-30T04:09:59.626467+00:00",
       "failed": false,
       "frequency": "daily"
     }
