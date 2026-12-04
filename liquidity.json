@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-03T13:18:05.460774+00:00",
+  "updated_at": "2026-12-04T09:08:59.829412+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -315,10 +315,14 @@
         {
           "date": "2026-11-25",
           "value": 6732044.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6737773.0
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-03T13:18:01.513244+00:00",
+      "fetchedAt": "2026-12-04T09:08:56.108479+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -635,10 +639,14 @@
         {
           "date": "2026-11-25",
           "value": 2963667.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2905422.0
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-03T13:18:01.513244+00:00",
+      "fetchedAt": "2026-12-04T09:08:56.108479+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -2143,10 +2151,14 @@
         {
           "date": "2026-12-02",
           "value": 0.876
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.94
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-03T13:18:01.513244+00:00",
+      "fetchedAt": "2026-12-04T09:08:56.108479+00:00",
       "failed": false,
       "frequency": "daily"
     },
@@ -3655,28 +3667,19 @@
         {
           "date": "2026-12-01",
           "value": 942107.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 944665.0
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-03T13:18:05.460774+00:00",
+      "fetchedAt": "2026-12-04T09:08:59.829412+00:00",
       "failed": false,
       "frequency": "daily"
     }
   },
   "rows": [
-    {
-      "date": "2025-10-08",
-      "value": 5791.53,
-      "walcl": 6590.815,
-      "tga": 794.054,
-      "rrp": 5.231,
-      "reserves": 2998471.0,
-      "sourceDates": {
-        "tga": "2025-10-08",
-        "rrp": "2025-10-08",
-        "reserves": "2025-10-08"
-      }
-    },
     {
       "date": "2025-10-15",
       "value": 5739.018,
@@ -4442,6 +4445,19 @@
         "tga": "2026-11-25",
         "rrp": "2026-11-25",
         "reserves": "2026-11-25"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "value": 5792.232,
+      "walcl": 6737.773,
+      "tga": 944.665,
+      "rrp": 0.876,
+      "reserves": 2905422.0,
+      "sourceDates": {
+        "tga": "2026-12-02",
+        "rrp": "2026-12-02",
+        "reserves": "2026-12-02"
       }
     }
   ],
