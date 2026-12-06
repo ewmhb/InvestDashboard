@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T03:54:12.067393+00:00",
+  "updated_at": "2026-12-06T14:20:14.795561+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -322,7 +322,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-06T03:54:07.407100+00:00",
+      "fetchedAt": "2026-12-06T14:20:10.817674+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -646,7 +646,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-06T03:54:07.407100+00:00",
+      "fetchedAt": "2026-12-06T14:20:10.817674+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -2154,7 +2154,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-06T03:54:07.407100+00:00",
+      "fetchedAt": "2026-12-06T14:20:10.817674+00:00",
       "failed": false,
       "frequency": "daily"
     },
@@ -3666,7 +3666,7 @@
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-06T03:54:12.067393+00:00",
+      "fetchedAt": "2026-12-06T14:20:14.795561+00:00",
       "failed": false,
       "frequency": "daily"
     }
