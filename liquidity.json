@@ -1,13 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T23:17:21.917649+00:00",
+  "updated_at": "2026-12-07T16:54:01.911731+00:00",
   "series": {
     "WALCL": {
       "rows": [
-        {
-          "date": "2025-06-04",
-          "value": 6672885.0
-        },
         {
           "date": "2025-06-11",
           "value": 6677155.0
@@ -322,16 +318,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-06T23:17:16.422712+00:00",
+      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
       "failed": false,
       "frequency": "weekly"
     },
     "WRESBAL": {
       "rows": [
-        {
-          "date": "2025-06-04",
-          "value": 3294381.0
-        },
         {
           "date": "2025-06-11",
           "value": 3407108.0
@@ -646,16 +638,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-06T23:17:16.422712+00:00",
+      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
       "failed": false,
       "frequency": "weekly"
     },
     "RRPONTSYD": {
       "rows": [
-        {
-          "date": "2025-06-04",
-          "value": 168.882
-        },
         {
           "date": "2025-06-05",
           "value": 152.727
@@ -2154,16 +2142,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-06T23:17:16.422712+00:00",
+      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
       "failed": false,
       "frequency": "daily"
     },
     "TGA": {
       "rows": [
-        {
-          "date": "2025-06-04",
-          "value": 376160.0
-        },
         {
           "date": "2025-06-05",
           "value": 350843.0
@@ -3666,7 +3650,7 @@
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-06T23:17:21.917649+00:00",
+      "fetchedAt": "2026-12-07T16:54:01.911731+00:00",
       "failed": false,
       "frequency": "daily"
     }
