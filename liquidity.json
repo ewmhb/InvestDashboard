@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T16:54:01.911731+00:00",
+  "updated_at": "2026-12-08T05:39:44.133282+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -318,7 +318,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
+      "fetchedAt": "2026-12-08T05:39:41.555997+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -638,16 +638,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
+      "fetchedAt": "2026-12-08T05:39:41.555997+00:00",
       "failed": false,
       "frequency": "weekly"
     },
     "RRPONTSYD": {
       "rows": [
-        {
-          "date": "2025-06-05",
-          "value": 152.727
-        },
         {
           "date": "2025-06-06",
           "value": 149.284
@@ -2139,19 +2135,19 @@
         {
           "date": "2026-12-04",
           "value": 0.504
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.686
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-07T16:53:55.374988+00:00",
+      "fetchedAt": "2026-12-08T05:39:41.555997+00:00",
       "failed": false,
       "frequency": "daily"
     },
     "TGA": {
       "rows": [
-        {
-          "date": "2025-06-05",
-          "value": 350843.0
-        },
         {
           "date": "2025-06-06",
           "value": 344758.0
@@ -3647,10 +3643,14 @@
         {
           "date": "2026-12-03",
           "value": 888126.0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 871712.0
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-07T16:54:01.911731+00:00",
+      "fetchedAt": "2026-12-08T05:39:44.133282+00:00",
       "failed": false,
       "frequency": "daily"
     }
