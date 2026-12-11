@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T20:49:21.710048+00:00",
+  "updated_at": "2026-12-11T12:01:52.400010+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -315,10 +315,14 @@
         {
           "date": "2026-12-02",
           "value": 6737773.0
+        },
+        {
+          "date": "2026-12-09",
+          "value": 6743107.0
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-10T20:47:07.659421+00:00",
+      "fetchedAt": "2026-12-11T11:59:31.843011+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -635,10 +639,14 @@
         {
           "date": "2026-12-02",
           "value": 2905422.0
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2992295.0
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-10T20:47:07.659421+00:00",
+      "fetchedAt": "2026-12-11T11:59:31.843011+00:00",
       "failed": false,
       "frequency": "weekly"
     },
@@ -2150,7 +2158,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-10T20:47:07.659421+00:00",
+      "fetchedAt": "2026-12-11T11:59:31.843011+00:00",
       "failed": false,
       "frequency": "daily"
     },
@@ -3659,28 +3667,19 @@
         {
           "date": "2026-12-08",
           "value": 860601.0
+        },
+        {
+          "date": "2026-12-09",
+          "value": 823025.0
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-10T20:49:21.710048+00:00",
+      "fetchedAt": "2026-12-11T12:01:52.400010+00:00",
       "failed": false,
       "frequency": "daily"
     }
   },
   "rows": [
-    {
-      "date": "2025-10-15",
-      "value": 5739.018,
-      "walcl": 6596.454,
-      "tga": 851.952,
-      "rrp": 5.484,
-      "reserves": 3019028.0,
-      "sourceDates": {
-        "tga": "2025-10-15",
-        "rrp": "2025-10-15",
-        "reserves": "2025-10-15"
-      }
-    },
     {
       "date": "2025-10-22",
       "value": 5680.454,
@@ -4446,6 +4445,19 @@
         "tga": "2026-12-02",
         "rrp": "2026-12-02",
         "reserves": "2026-12-02"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "value": 5919.801,
+      "walcl": 6743.107,
+      "tga": 823.025,
+      "rrp": 0.281,
+      "reserves": 2992295.0,
+      "sourceDates": {
+        "tga": "2026-12-09",
+        "rrp": "2026-12-09",
+        "reserves": "2026-12-09"
       }
     }
   ],
