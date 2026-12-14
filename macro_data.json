@@ -1,13 +1,9 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+  "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
   "series": {
     "DGS2": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 3.94
-        },
         {
           "date": "2025-06-12",
           "value": 3.9
@@ -1506,15 +1502,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/DGS2",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "DGS5": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 4.02
-        },
         {
           "date": "2025-06-12",
           "value": 3.97
@@ -3013,15 +3005,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/DGS5",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "DGS10": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 4.41
-        },
         {
           "date": "2025-06-12",
           "value": 4.36
@@ -4520,15 +4508,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "DGS30": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 4.91
-        },
         {
           "date": "2025-06-12",
           "value": 4.84
@@ -6027,15 +6011,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/DGS30",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "DFII10": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 2.14
-        },
         {
           "date": "2025-06-12",
           "value": 2.11
@@ -7534,15 +7514,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/DFII10",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "T10YIE": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 2.27
-        },
         {
           "date": "2025-06-12",
           "value": 2.25
@@ -9045,15 +9021,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/T10YIE",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "VIXCLS": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 17.26
-        },
         {
           "date": "2025-06-12",
           "value": 18.02
@@ -10608,15 +10580,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "WALCL": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 6677155.0
-        },
         {
           "date": "2025-06-18",
           "value": 6681056.0
@@ -10931,15 +10899,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "WTREGEN": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 332907.0
-        },
         {
           "date": "2025-06-18",
           "value": 337762.0
@@ -11254,15 +11218,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WTREGEN",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "RRPONTSYD": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 204.625
-        },
         {
           "date": "2025-06-12",
           "value": 181.417
@@ -12761,15 +12721,11 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "WRESBAL": {
       "rows": [
-        {
-          "date": "2025-06-11",
-          "value": 3407108.0
-        },
         {
           "date": "2025-06-18",
           "value": 3406366.0
@@ -13084,7 +13040,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "ICSA": {
@@ -13403,7 +13359,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/ICSA",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "CCSA": {
@@ -13718,7 +13674,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/CCSA",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "UNRATE": {
@@ -13793,7 +13749,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/UNRATE",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     },
     "PAYEMS": {
@@ -13872,7 +13828,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/PAYEMS",
-      "fetchedAt": "2026-12-13T19:52:14.426059+00:00",
+      "fetchedAt": "2026-12-14T10:40:08.292617+00:00",
       "failed": false
     }
   }
