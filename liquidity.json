@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T02:03:38.206512+00:00",
+  "updated_at": "2026-12-19T10:44:22.306155+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -3678,7 +3678,7 @@
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-19T02:03:38.206512+00:00",
+      "fetchedAt": "2026-12-19T10:44:22.306155+00:00",
       "failed": false,
       "frequency": "daily"
     }
