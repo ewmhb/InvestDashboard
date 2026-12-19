@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T21:08:53.010167+00:00",
+  "updated_at": "2026-12-19T02:03:38.206512+00:00",
   "series": {
     "WALCL": {
       "rows": [
@@ -2169,10 +2169,6 @@
     "TGA": {
       "rows": [
         {
-          "date": "2025-06-16",
-          "value": 446302.0
-        },
-        {
           "date": "2025-06-17",
           "value": 409139.0
         },
@@ -3682,7 +3678,7 @@
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-18T21:08:53.010167+00:00",
+      "fetchedAt": "2026-12-19T02:03:38.206512+00:00",
       "failed": false,
       "frequency": "daily"
     }
