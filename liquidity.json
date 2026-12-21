@@ -1,13 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T12:56:00.231571+00:00",
+  "updated_at": "2026-12-21T23:32:11.271093+00:00",
   "series": {
     "WALCL": {
       "rows": [
-        {
-          "date": "2025-06-18",
-          "value": 6681056.0
-        },
         {
           "date": "2025-06-25",
           "value": 6662200.0
@@ -322,16 +318,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WALCL",
-      "fetchedAt": "2026-12-18T21:06:30.972841+00:00",
-      "failed": true,
+      "fetchedAt": "2026-12-21T23:32:04.999231+00:00",
+      "failed": false,
       "frequency": "weekly"
     },
     "WRESBAL": {
       "rows": [
-        {
-          "date": "2025-06-18",
-          "value": 3406366.0
-        },
         {
           "date": "2025-06-25",
           "value": 3369328.0
@@ -646,24 +638,12 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/series/WRESBAL",
-      "fetchedAt": "2026-12-18T21:06:30.972841+00:00",
-      "failed": true,
+      "fetchedAt": "2026-12-21T23:32:04.999231+00:00",
+      "failed": false,
       "frequency": "weekly"
     },
     "RRPONTSYD": {
       "rows": [
-        {
-          "date": "2025-06-16",
-          "value": 140.759
-        },
-        {
-          "date": "2025-06-17",
-          "value": 168.939
-        },
-        {
-          "date": "2025-06-18",
-          "value": 205.05
-        },
         {
           "date": "2025-06-20",
           "value": 138.283
@@ -2159,11 +2139,15 @@
         {
           "date": "2026-12-18",
           "value": 0.468
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.296
         }
       ],
       "source": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "fetchedAt": "2026-12-18T21:06:30.972841+00:00",
-      "failed": true,
+      "fetchedAt": "2026-12-21T23:32:04.999231+00:00",
+      "failed": false,
       "frequency": "daily"
     },
     "TGA": {
@@ -3667,10 +3651,14 @@
         {
           "date": "2026-12-17",
           "value": 902930.0
+        },
+        {
+          "date": "2026-12-18",
+          "value": 901730.0
         }
       ],
       "source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
-      "fetchedAt": "2026-12-21T12:56:00.231571+00:00",
+      "fetchedAt": "2026-12-21T23:32:11.271093+00:00",
       "failed": false,
       "frequency": "daily"
     }
@@ -4457,5 +4445,5 @@
       }
     }
   ],
-  "failed": true
+  "failed": false
 }
