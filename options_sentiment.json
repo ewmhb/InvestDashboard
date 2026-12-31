@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "rows": [
-    {
-      "date": "2026-09-14",
-      "index_pc": 0.96,
-      "equity_pc": 0.67
-    },
     {
       "date": "2026-09-15",
       "index_pc": 1.01,
@@ -325,16 +320,21 @@
       "date": "2026-12-29",
       "index_pc": 0.94,
       "equity_pc": 0.6
+    },
+    {
+      "date": "2026-12-30",
+      "index_pc": 1.08,
+      "equity_pc": 0.63
     }
   ],
   "market_context": {
     "skew": {
-      "date": "2026-12-29",
-      "value": 149.95
+      "date": "2026-12-30",
+      "value": 149.14
     },
     "vix": {
-      "date": "2026-12-28",
-      "value": 15.43
+      "date": "2026-12-29",
+      "value": 15.55
     }
   }
 }
